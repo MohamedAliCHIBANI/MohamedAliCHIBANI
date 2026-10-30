@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Machine Learning & AI Engineer</b> · Computer Vision · Data Science<br>
-  Deep Learning Intern @ University of Guelph 🇨🇦 · Computer Engineering @ ENICarthage 🇹🇳 · NVIDIA & AWS Certified
+  Computer Engineering @ ENICarthage 🇹🇳 · Ex-Deep Learning Intern @ University of Guelph 🇨🇦 · NVIDIA & AWS Certified
 </p>
 
 <p align="center">
@@ -15,11 +15,11 @@
 
 ### 🧠 About Me
 
-- 🎓 Final-year **Computer Engineering** student at **ENICarthage**, graduating in **2026** and ready to join a team full-time.
-- 🔬 Currently a **Deep Learning Intern at the University of Guelph**, building an open-source, reproducible pipeline that benchmarks statistical, ML, and DL methods for finding genetic variants (SNPs) that predict plant traits — a sparse, high-dimensional problem with far more features than samples.
+- 🎓 **Computer Engineering** at **ENICarthage** (class of **2026**), back in Tunisia 🇹🇳 and ready to join a team full-time.
+- 🔬 Completed my **PFE (end-of-studies project) as a Deep Learning Intern at the University of Guelph** 🇨🇦, working on genomic prediction: finding the genetic variants (SNPs) that predict plant traits — a sparse, high-dimensional problem with far more features than samples. The main outcome, **[GenoAttn-BNN](https://github.com/MohamedAliCHIBANI/Geno_Atten_BNN)**, is now open source.
 - 👁️ I work across the stack: **deep learning & computer vision** (YOLOv8, OpenCV, CNNs), **classic ML** (XGBoost, random forests), and **full-stack development** (Spring Boot, Angular, FastAPI, PostgreSQL).
 - 🚀 I like turning hard problems into working systems — and shipping models that solve real problems.
-- 📫 Open to **full-time ML / AI Engineering roles**. Feel free to reach out!
+- 📫 Open to **full-time ML / AI Engineering roles** (on-site in Tunisia or remote) and **freelance projects**. Feel free to reach out!
 
 ---
 
@@ -31,7 +31,7 @@
 |---|---|---|
 | 🦂 **[Scorpion Detection (YOLOv8)](https://github.com/MohamedAliCHIBANI/scorpion-detector)** | Real-time computer vision system that detects scorpions **at night** by exploiting their natural fluorescence under UV light — something ordinary cameras can't do in the dark. Trained a YOLOv8 model to **~75% mAP@0.5** over 100 epochs and owned the full pipeline from data collection & annotation through training to a deployed web app to improve safety in rural areas. | `YOLOv8` `OpenCV` `Python` `FastAPI` |
 | 📄 **[DocMind — AI Document Automation](https://github.com/MohamedAliCHIBANI/ai-doc-automation)** | Full-stack app that extracts structured insights (summary, key points, sentiment, document type) from **PDF, CSV, and TXT** files using GPT-4o-mini. Supabase auth with Google OAuth + JWT, usage tiers, a Dockerized FastAPI backend, a pytest/GitHub Actions CI pipeline, and a **[live demo](http://docanalyzer.dev/)**. | `FastAPI` `OpenAI` `Supabase` `Docker` `CI` |
-| 🧬 **SNP Feature Selection for Plant Traits** *(PFE @ University of Guelph)* | Automated, reproducible, **HPC-ready** pipeline benchmarking LASSO/elastic-net, RF/XGBoost/SVM-RFE, and attention/autoencoder methods, then validating selected features with CNN & Bayesian DL models against standard GWAS. *(Repo link coming soon — see note below.)* | `PyTorch` `scikit-learn` `XGBoost` `HPC` |
+| 🧬 **[GenoAttn-BNN — Genomic Prediction](https://github.com/MohamedAliCHIBANI/Geno_Atten_BNN)** *(PFE @ University of Guelph)* | Predicts plant traits from genome-wide SNP genotypes with a **1D-CNN + multi-head self-attention + Bayesian neural network** head, summed with an additive linear (GBLUP-like) path. Outputs **calibrated uncertainty** (phenotype ± σ) and a ranked list of the most important SNPs via attention rollout × saliency. Evaluated on wheat, chickpea, and soybean with paired 10-fold CV; Docker + Slurm-ready for HPC. | `PyTorch` `Bayesian DL` `Attention` `Docker` `Slurm` |
 | 💸 **[Money Management](https://github.com/MohamedAliCHIBANI/Money-Management)** | A personal finance / money-management application. | `TypeScript` |
 | ⚙️ **[DevOps Project](https://github.com/MohamedAliCHIBANI/devops_Project)** | CI/CD and DevOps automation project. | `Python` `DevOps` |
 
@@ -82,5 +82,5 @@
 ---
 
 <p align="center">
-  📍 Guelph, Ontario, Canada &nbsp;·&nbsp; 💬 Always happy to talk ML, computer vision, and shipping real systems.
+  📍 Tunisia 🇹🇳 &nbsp;·&nbsp; 💬 Always happy to talk ML, computer vision, and shipping real systems.
 </p>
